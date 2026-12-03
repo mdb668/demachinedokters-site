@@ -8,7 +8,7 @@ image: "/images/fotos/training.jpg"
 imageAlt: "Training in een klaslokaal met flip-over."
 order: 8
 slug: "technische-dienst-ondersteunen"
-seoTitle: "Technische dienst ondersteunen en trainen | De Machinedokters"
+seoTitle: "Technische dienst ondersteunen | De Machinedokters"
 seoDescription: "We lossen samen met je technische dienst hardnekkige storingen op en trainen je mensen, zodat ze het daarna zelf kunnen. Vanuit Alphen, in Noord-Brabant."
 ctaTitle: "Heeft je TD geen tijd voor de echte oorzaak?"
 ctaText: "We bespreken welke storingen je kwijt wilt en wat je TD daarna zelf moet kunnen."

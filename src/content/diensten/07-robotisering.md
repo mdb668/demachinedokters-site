@@ -9,7 +9,7 @@ image: "/images/robotisering/palletiseercel-fanuc.jpg"
 imageAlt: "Twee FANUC-palletiseerrobots in een afgeschermde robotcel naast een transportband."
 order: 7
 slug: "robotisering"
-seoTitle: "Robotisering en robot automatisering van je productie | De Machinedokters"
+seoTitle: "Robot automatisering in je productielijn | De Machinedokters"
 seoDescription: "Robots voor palletiseren, stapelen en handling, ingepast in je bestaande lijn. Merkonafhankelijk. Cobot-palletiseerder vanaf ongeveer €41.500 excl. btw."
 ctaTitle: "Repeterend werk dat een robot kan overnemen?"
 ctaText: "We kijken eerlijk of een robot, cobot of eenvoudige automatisering het beste past."

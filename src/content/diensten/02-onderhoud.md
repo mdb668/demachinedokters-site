@@ -73,4 +73,4 @@ Je kunt ons ook alleen de analyse laten doen, zonder uitvoering. Je krijgt dan e
 
 Bij een voedingsproducent in West-Brabant stond 24 uur per dag een extra operator aan de lijn om verpakkingen te controleren. De analyse liet zien dat de vuller niet altijd precies op tijd startte en stopte. Met betere timing en een afblaassysteem was het probleem weg, en bespaarde de producent 3 fte, voor minder dan €10.000 inclusief training en inbedrijfstelling. [Lees de hele case](/case-vulproces-voedingsproducent/).
 
-Lees ook waarom [tijdelijke oplossingen je proces langzaam slopen](/post/de-duct-tape-methode-waarom-tijdelijke-oplossingen-je-proces-langzaam-slopen/), en hoe we daarna met [onderhoud dat storingen voorkomt](/service-onderhoud/) de storingen voorblijven.
+Lees ook waarom [tijdelijke oplossingen je proces langzaam slopen](/post/de-duct-tape-methode-waarom-tijdelijke-oplossingen-je-proces-langzaam-slopen/), en hoe we daarna met [machineonderhoud dat storingen voorkomt](/service-onderhoud/) de storingen voorblijven.

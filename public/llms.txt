@@ -4,7 +4,8 @@
 
 ## Wat wij doen
 - Procesoptimalisatie en industriële automatisering van bestaande productielijnen (hogere OEE, minder stilstand, minder personeelsafhankelijkheid)
-- Onderhoud en storingsanalyse van productiemachines: preventief, correctief en predictief
+- Machineonderhoud van productiemachines: preventief, correctief en predictief, gericht op de storingen die productie kosten (https://www.demachinedokters.nl/service-onderhoud/)
+- Storingsanalyse: de echte oorzaak vinden van storingen die steeds terugkomen, over mechanica, elektrotechniek en besturing heen (https://www.demachinedokters.nl/diensten/onderhoud-storingsanalyse/)
 - Software- en PLC-integratie, dashboards met productiedata
 - Training en ondersteuning van operators, monteurs en engineers
 - Technische dienst ondersteunen: samen met de technische dienst hardnekkige storingen oplossen en de mensen trainen, zodat ze het daarna zelf kunnen

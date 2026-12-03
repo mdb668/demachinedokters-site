@@ -1,6 +1,6 @@
 ---
 title: "Robot of cobot? Zo maak je de juiste keuze voor je productielijn"
-seoTitle: "Robot of cobot? Zo kies je voor je productielijn"
+seoTitle: "Wat is een cobot? Robot of cobot voor je productielijn"
 slug: "robot-of-cobot"
 date: 2026-10-15
 author: "De Machinedokters"
@@ -8,7 +8,7 @@ readingTime: "7 minuten"
 excerpt: "Een cobot voelt als de veilige, makkelijke keuze. Maar een cobotarm is niet automatisch een collaboratieve toepassing. Wat de doorslag geeft is hoe mens en robot samenwerken, wat de risico's van de toepassing zijn en hoeveel output je nodig hebt."
 cover: "/images/robotisering/robot-vs-cobot.jpg"
 coverAlt: "Robot versus cobot: links een cobot-palletiseerder met dozen, rechts een industriële FANUC-robot in een afgeschermde cel."
-seoDescription: "Robot of cobot? Vergelijking op kosten, snelheid, veiligheid en normen (ISO 10218, ISO/TS 15066, PL d), plus de TÜV-gekeurde cobot-palletiseerder voor dozen."
+seoDescription: "Wat is een cobot en wanneer kies je een industriële robot? Vergelijking op kosten, snelheid, veiligheid en normen, plus de TÜV-gekeurde cobot-palletiseerder."
 faq:
   - question: "Wat is een cobot?"
     answer: "Een cobot (collaboratieve robot) is een robotarm die gemaakt is om dicht bij mensen te werken. Hij kan zijn kracht en snelheid begrenzen en stopt bij contact. Cobots zijn compact en snel te programmeren, maar trager en minder sterk dan een industriële robot. Of een cobot echt naast mensen mag werken, hangt af van de complete toepassing: grijper, product en werkplek."

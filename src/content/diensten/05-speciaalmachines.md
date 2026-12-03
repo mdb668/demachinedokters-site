@@ -9,8 +9,8 @@ image: "/images/fotos/transportsysteem.jpg"
 imageAlt: "Op maat gebouwd transportsysteem met rollenbanen in een fabriekshal."
 order: 5
 slug: "speciaalmachines"
-seoTitle: "Machine laten bouwen: speciaal machinebouw op maat | De Machinedokters"
-seoDescription: "Machine laten bouwen? We ontwerpen en bouwen hem zelf, in Alphen. Projecten vanaf €6.000 excl. btw, gemiddeld een half jaar tot hij draait."
+seoTitle: "Machine laten bouwen: speciaalmachinebouw | De Machinedokters"
+seoDescription: "Machine laten bouwen? We ontwerpen, bouwen en CE-markeren hem in eigen huis in Alphen (NB). Projecten vanaf €6.000 excl. btw. Bespreek je idee met ons."
 ctaTitle: "Idee voor een machine?"
 ctaText: "Bespreek het met ons. We denken mee over haalbaarheid, investering en terugverdientijd."
 relatedCases:

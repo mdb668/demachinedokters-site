@@ -55,7 +55,7 @@ Voor het stapelen van dozen leveren we een complete cobot-palletiseerder, **kant
 
 Kant-en-klaar geïnstalleerd met een standaard pickpoint vanaf ongeveer **€41.500** excl. btw. Extra's zoals een rollenbaan, een dubbele grijper of een aangepaste aanvoer komen erbij.
 
-Deze kant-en-klare palletiseerder staat er **binnen twee maanden**. [Vraag hem aan](/contact/).
+Deze kant-en-klare palletiseerder staat er **binnen twee maanden**. [Vraag hem aan](/contact/). Alle details staan op de pagina [cobot-palletiseerder](/diensten/cobot-palletiseerder/).
 
 ## Robot of cobot? De grootste misvatting
 

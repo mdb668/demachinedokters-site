@@ -32,7 +32,7 @@ faq:
     answer: "Dan komt er een aangepaste aanvoer of rollenbaan bij. Moet de robot ook vouwen, tapen of andere producten pakken, dan bouwen we een robotcel op maat. Zie [robotisering](/diensten/robotisering/)."
 ---
 
-Dozen op een pallet stapelen is zwaar en eentonig werk. Voor die ene taak hoef je geen robotcel op maat te laten bouwen. Wij leveren een complete cobot-palletiseerder, kant-en-klaar en **TÜV-gekeurd**. We installeren hem met een standaard pickpoint en hij kan direct draaien.
+Dozen op een pallet stapelen is zwaar en eentonig werk. Voor die ene taak hoef je geen robotcel op maat te laten bouwen. Wij leveren een complete cobot-palletiseerder (ook wel cobot-stapelaar), kant-en-klaar en **TÜV-gekeurd**. We installeren hem met een standaard pickpoint en hij kan direct draaien.
 
 [FOTO: de cobot-palletiseerder in bedrijf bij een klant of in de werkplaats, operator op de achtergrond, liggend 16:9, komt hier bovenaan naast de intro]
 

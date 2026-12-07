@@ -44,18 +44,11 @@ We zijn het sterkst in de speciale gevallen: waar een standaardoplossing niet pa
 
 ## Kant-en-klare cobot-palletiseerder voor dozen
 
-Voor het stapelen van dozen leveren we een complete cobot-palletiseerder, **kant-en-klaar en TÜV-gekeurd**.
+Voor het stapelen van dozen leveren we een complete cobot-palletiseerder, **kant-en-klaar en TÜV-gekeurd**. Geïnstalleerd met een standaard pickpoint vanaf ongeveer **€41.500** excl. btw, en hij staat er **binnen twee maanden**.
 
 ![Cobot-palletiseerder met een volle pallet dozen.](/images/robotisering/cobot-palletiseerder-dozen.jpg)
 
-- **Standaard pickpoint.** We installeren hem, de dozen komen aan op een vaste oppakplek en hij kan direct draaien.
-- Stapelt tot **220 cm** hoog, op **twee palletplaatsen**: de robot stapelt door terwijl de volle pallet wordt weggereden.
-- Nieuw stapelpatroon instellen op het touchscreen, **zonder te programmeren**.
-- **9 tot 20 dozen per minuut** en dozen tot ongeveer **38 kg**, afhankelijk van de uitvoering.
-
-Kant-en-klaar geïnstalleerd met een standaard pickpoint vanaf ongeveer **€41.500** excl. btw. Extra's zoals een rollenbaan, een dubbele grijper of een aangepaste aanvoer komen erbij.
-
-Deze kant-en-klare palletiseerder staat er **binnen twee maanden**. [Vraag hem aan](/contact/). Alle details staan op de pagina [cobot-palletiseerder](/diensten/cobot-palletiseerder/).
+Stapelhoogte, snelheid, gewichten en de extra's staan op de pagina [cobot-palletiseerder](/diensten/cobot-palletiseerder/).
 
 ## Robot of cobot? De grootste misvatting
 

@@ -172,7 +172,7 @@ Voor het stapelen van dozen hoef je geen maatwerkcel te laten bouwen. Wij levere
 - **9 tot 20 dozen per minuut**, afhankelijk van de uitvoering en het stapelpatroon (met enkele of dubbele grijper).
 - **Dozen tot ongeveer 38 kg**, afhankelijk van de uitvoering.
 
-Kant-en-klaar geïnstalleerd met een standaard pickpoint vanaf ongeveer **€41.500** excl. btw. Extra's zoals een rollenbaan of een dubbele grijper komen erbij.
+Kant-en-klaar geïnstalleerd met een standaard pickpoint vanaf ongeveer **€41.500** excl. btw. Extra's zoals een rollenbaan of een dubbele grijper komen erbij. Prijs, levertijd en uitvoeringen staan op de pagina [cobot-palletiseerder](/diensten/cobot-palletiseerder/).
 
 Dit is de situatie waarin een cobot echt de snelste en voordeligste keuze is: de toepassing is standaard, de veiligheid is als geheel gekeurd en je hoeft niets te laten ontwikkelen.
 

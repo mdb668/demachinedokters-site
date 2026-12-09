@@ -119,6 +119,14 @@
       "href": "/diensten/speciaalmachines"
     },
     {
+      "label": "Storingsanalyse",
+      "href": "/diensten/onderhoud-storingsanalyse"
+    },
+    {
+      "label": "Robots en cobots",
+      "href": "/diensten/robotisering"
+    },
+    {
       "label": "Machinecheck",
       "href": "/machinecheck"
     }

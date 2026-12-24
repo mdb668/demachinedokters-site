@@ -33,3 +33,15 @@ npm run build       # bouwt naar dist/ (inclusief postbuild-stap)
 ## Documentatie Astro
 - [Content collections](https://docs.astro.build/en/guides/content-collections/)
 - [Routing](https://docs.astro.build/en/guides/routing/)
+
+## Sessiesamenvatting naar Notion (verplicht)
+Deze regel staat ook in Mike's lokale `~/.claude/CLAUDE.md`, maar cloudsessies en geplande runs lezen dat bestand niet. Daarom staat hij hier.
+
+Aan het eind van elke sessie waarin je iets aan deze repo wijzigt (commit, branch of PR), voeg je via de Notion-koppeling onderaan de pagina **Inbox Claude Code** (https://app.notion.com/p/403b067d38a281dfa0bbdcc5995b3d80) een samenvatting van maximaal 10 regels toe:
+- Project: website demachinedokters.nl (repo demachinedokters-site)
+- Datum
+- Wat gedaan (met commit- of PR-nummer)
+- Wat besloten
+- Open punten, ook of het al live staat
+
+Wijzig nooit bestaande tekst in Notion. Werkt de koppeling niet, zet de samenvatting dan in de chat en meld dat hij niet in Notion staat. Schrijf Nederlands, kort, zonder gedachtestreepjes.

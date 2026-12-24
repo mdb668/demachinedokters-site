@@ -73,4 +73,8 @@ Je kunt ons ook alleen de analyse laten doen, zonder uitvoering. Je krijgt dan e
 
 Bij een voedingsproducent in West-Brabant stond 24 uur per dag een extra operator aan de lijn om verpakkingen te controleren. De analyse liet zien dat de vuller niet altijd precies op tijd startte en stopte. Met betere timing en een afblaassysteem was het probleem weg, en bespaarde de producent 3 fte, voor minder dan €10.000 inclusief training en inbedrijfstelling. [Lees de hele case](/case-vulproces-voedingsproducent/).
 
+## Storingen eerder zien aankomen
+
+Bij een verpakkingsproducent die levert aan Unilever kwamen storingen steeds onverwacht. De lijn vervangen was geen optie. We gingen de kritische onderdelen monitoren, zodat afwijkend gedrag zichtbaar werd voordat de lijn stilviel, en leerden de operators die signalen te lezen. De ongeplande stilstand daalde met **30%** en de investering was binnen zes maanden terugverdiend. [Lees hoe de stilstand daalde](/case-toeleverancier-unilever/).
+
 Lees ook waarom [tijdelijke oplossingen je proces langzaam slopen](/post/de-duct-tape-methode-waarom-tijdelijke-oplossingen-je-proces-langzaam-slopen/), en hoe we daarna met [machineonderhoud dat storingen voorkomt](/service-onderhoud/) de storingen voorblijven.

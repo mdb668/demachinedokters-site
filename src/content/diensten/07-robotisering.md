@@ -50,6 +50,14 @@ Voor het stapelen van dozen leveren we een complete cobot-palletiseerder, **kant
 
 Stapelhoogte, snelheid, gewichten en de extra's staan op de pagina [cobot-palletiseerder](/diensten/cobot-palletiseerder/).
 
+## Palletautomatisering in een bestaande fabriek
+
+Een producent van aluminium blikjes wilde automatisch stapelen, maar had er geen vloerruimte voor. Het heftruckpad moest blijven, en de handmatige verpakkingsmachine ook, voor speciale series.
+
+We brachten het transport onder de grond. Daardoor kwam er aan één kant van het heftruckpad ruimte vrij voor twee robots, en bleef de andere kant zoals hij was. De lijn draait nu **40% sneller**. [Lees de case over palletautomatisering](/case-aluminium/).
+
+Ook dozen opzetten kan erbij. Bij een andere klant [vouwt, tapet en stapelt één robot de dozen](/case-dozen-vouwen-stapelen/), en voert de installatie de pallets automatisch aan en af.
+
 ## Robot of cobot? De grootste misvatting
 
 Een cobot lijkt de veilige keuze: hij is trager en aanraakveilig. Uit de doos klopt dat. Maar wat zit er in de hand van die cobot, en wat pakt hij op?

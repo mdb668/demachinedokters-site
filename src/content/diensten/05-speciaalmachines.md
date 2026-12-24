@@ -15,8 +15,8 @@ ctaTitle: "Idee voor een machine?"
 ctaText: "Bespreek het met ons. We denken mee over haalbaarheid, investering en terugverdientijd."
 relatedCases:
   - "case-stabalkmachine"
+  - "case-dozen-vouwen-stapelen"
   - "case-aluminium"
-  - "case-altrex"
 faq:
   - question: "Wat kost een speciaalmachine?"
     answer: "Onze projecten liggen tussen de €6.000 en €400.000 excl. btw per project. Een eenvoudige automatisering van één handeling begint al rond €6.000. Een kant-en-klare cobot-palletiseerder voor dozen staat er vanaf ongeveer €41.500, geïnstalleerd met een standaard pickpoint. Complete lijnen of meerdere machines kunnen samen hoger uitkomen. Wat het jou kost, hangt af van het aantal handelingen, de snelheid, de productvariatie en hoeveel flexibiliteit je nodig hebt."
@@ -37,6 +37,22 @@ faq:
 ---
 
 Sommige producten passen niet in een machine uit de catalogus: een afwijkend formaat, een kwetsbaar materiaal, een handeling die tot nu toe alleen met de hand lukte. Dan bouwen we hem zelf: machines voor handling, palletiseren, bewerkingen en assemblage. We ontwerpen hem rond jouw product en jouw proces, zodat hij precies doet wat nodig is en niets overbodigs.
+
+## Voorbeelden van machinebouw op maat
+
+### Stabalkmachine: de machine boort, de operator assembleert
+
+Bij een stabalk moeten de gaten op precies de juiste plek zitten. Met de hand hangt dat af van wie er aan de lijn staat. Daarom bouwden we de ST-01: de operator legt de onderdelen en de balk in, de machine perst en boort. Daarna zet de operator de popnagels.
+
+Een ander product? Twee schroefjes los, andere producthouders erin en een ander recept kiezen. We gebruikten standaard componenten, zodat onderdelen over jaren nog te krijgen zijn. [Bekijk de stabalkmachine](/case-stabalkmachine/).
+
+![Vier pneumatische boorunits boven de blauwe producthouders van de stabalkmachine ST-01.](/images/cases/stabalkmachine-st01-boorunits.jpg)
+
+### Eén robot die dozen vouwt, tapet en stapelt
+
+Een platte doos is slap en ligt niet altijd hetzelfde. We ontwikkelden een vouwtool waar de robot de doos langs beweegt, zodat die zichzelf vouwt. Dezelfde robot tapet hem dicht en stapelt hem later gevuld op de pallet. Met de dozenleverancier spraken we af dat de dozen altijd op dezelfde manier worden aangeboden. [Lees hoe de robot dozen vouwt](/case-dozen-vouwen-stapelen/).
+
+![Een ABB-robot vouwt een doos uit, naast een stapel platte dozen.](/images/robotisering/dozen-vouwen-robot.jpg)
 
 ## Wat kost machinebouw op maat?
 
@@ -74,7 +90,7 @@ Onze eerste inschatting stellen we bij elke stap bij. Bouwen doen we pas als jij
 
 ### 3. Bouwen
 
-Waar het kan, bouwen we de machine in onze werkplaats in Alphen. Een aanpassing of een deel van een productielijn bouwen we bij jou op locatie. Een voorbeeld is de [stabalkmachine](/case-stabalkmachine/).
+Waar het kan, bouwen we de machine in onze werkplaats in Alphen. Een aanpassing of een deel van een productielijn bouwen we bij jou op locatie.
 
 We gaan door tot we opleveren wat we samen hebben afgesproken. Ontdekken we halverwege dat er iets mist, dan zoeken we samen een oplossing.
 

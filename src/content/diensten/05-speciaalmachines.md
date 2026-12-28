@@ -92,4 +92,4 @@ Gemiddeld zit er een half jaar tussen het eerste bezoek en een draaiende machine
 
 ## Ombouwen en verplaatsen, ook zonder tekeningen
 
-Niet elk project begint bij een leeg vel. Vaak bouwen we om, verplaatsen we machines of passen we bestaande installaties aan waar we niet vanaf de tekening bij zijn geweest. Dan is niet alles gedocumenteerd, en lossen we het op zoals we het tegenkomen: in het werk, op de vloer. Zo verplaatsten en verbeterden we bij een [producent in de verpakkingsindustrie](/case-verpakkingsindustrie/) een complete lijn.
+Niet elk project begint bij een leeg vel. Vaak bouwen we om, verplaatsen we machines of passen we bestaande installaties aan waar we niet vanaf de tekening bij zijn geweest. Dan is niet alles gedocumenteerd, en lossen we het op zoals we het tegenkomen: in het werk, op de vloer. Zo verplaatsten en verbeterden we bij een [producent in de verpakkingsindustrie](/case-verpakkingsindustrie/) een complete lijn. Lees ook [wanneer een machine na een ombouw opnieuw CE-markering nodig heeft](/post/machine-ombouwen-ce-markering/).
